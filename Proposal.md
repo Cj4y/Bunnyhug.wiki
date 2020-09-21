@@ -70,13 +70,13 @@ _*The beta-tester agreement will be sent shortly by email._
 
 ## Software interfaces to be used
 At this point, the known technologies/ programming languages to be used are:
-React
-Rails
-Elastic search
-Python - most common machine learning libraries
-Git
-Amazon AWS
-graphql
+* React
+* Rails
+* Elastic search
+* Python - most common machine learning libraries
+* Git
+* Amazon AWS
+* graphql
 _*However, this may change to meet the project requirements, or due to development constraints._
 
  
