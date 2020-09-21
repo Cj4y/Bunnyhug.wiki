@@ -46,7 +46,7 @@ _*The beta-tester agreement will be sent shortly by email._
 ## Schedule
 ### Meetings are weekly “in person” meetings
 (In person for Ameya, video conferencing with Yask)
-|** Bi-monthly meeting** | **Topic **                                                                   |
+|**Bi-monthly meeting** | **Topic**                                                             |
 |--------------------|--------------------------------------------------------------------------|
 | Sept. 21           | Project proposal phase Requirements and Elicitation                      |
 | Sept 26            | Programming milestone (Rails app, “Get One Done”)                        |
