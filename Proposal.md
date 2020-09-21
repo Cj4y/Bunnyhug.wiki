@@ -24,20 +24,24 @@ The target user base is normal people, Instagram fashion influencers selling old
 
 ## Customers
 ### Ameya Bongale
-“User”
 bameya1990@gmail.com
+
 Who is a systems engineer and worked on business operations at Amazon.
+“User”
+
 [LinkedIn link](https://www.linkedin.com/in/ameyabongale/)
  
 and 
  
 ### Yask Srivastava 
 yask123@gmail.com
+
 Who is a software developer at Shopify.
 “Domain expert”
+
 [GitHub link](https://github.com/yask123)
 
-### *The beta-tester agreement will be sent shortly by email.
+_*The beta-tester agreement will be sent shortly by email._
 
 ## Schedule
 ### Meetings are weekly “in person” meetings
