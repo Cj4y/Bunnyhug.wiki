@@ -77,6 +77,7 @@ At this point, the known technologies/ programming languages to be used are:
 * Git
 * Amazon AWS
 * graphql
+
 _*However, this may change to meet the project requirements, or due to development constraints._
 
  
