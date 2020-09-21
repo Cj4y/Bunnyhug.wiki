@@ -1,11 +1,11 @@
 # Capstone Project
-SEG 4910 & SEG 4911 Fall
-Cheryl Tollola
-8317298
-BASc Software Engineering (CO-OP)
+## SEG 4910 & SEG 4911 Fall
+### Cheryl Tollola
+### 8317298
+### BASc Software Engineering (CO-OP)
 
 
-Roles
+## Roles
 Cheryl Tollola is the project manager, lead software architect and main programmer.
 I will be responsible for keeping my schedule in check, as well as a clear and documented project structure. As the main programmer, I will handle all front-end, back-end and machine learning programming aspects of the capstone project.
 
@@ -23,7 +23,6 @@ The target user base is normal people, Instagram fashion influencers selling old
  
  
 
-
 ## Customers
 ### Ameya Bongale
 “User”
@@ -39,12 +38,12 @@ Who is a software developer at Shopify.
 “Domain expert”
 [GitHub link](https://github.com/yask123)
 
-###*The beta-tester agreement will be sent shortly by email.
+### *The beta-tester agreement will be sent shortly by email.
 
-##Schedule
-###Meetings are weekly “in person” meetings
+## Schedule
+### Meetings are weekly “in person” meetings
 (In person for Ameya, video conferencing with Yask)
-| Bi-monthly meeting | Topic                                                                    |
+|** Bi-monthly meeting** | **Topic **                                                                   |
 |--------------------|--------------------------------------------------------------------------|
 | Sept. 21           | Project proposal phase Requirements and Elicitation                      |
 | Sept 26            | Programming milestone (Rails app, “Get One Done”)                        |
@@ -71,11 +70,11 @@ Python - most common machine learning libraries
 Git
 Amazon AWS
 graphql
-*However, this may change to meet the project requirements, or due to development constraints
+### *However, this may change to meet the project requirements, or due to development constraints
 
  
 ## Engineering challenges and risks
-| Challenge/ risk | How to  address it |
+| **Challenge/ risk** | **How to  address it** |
 |-|-|
 | Difficulty integrating different technologies with the short amount of time, and lack of other developers | -research existing apis or method -reduce the requirements  -search for advice from experienced developers |
 | The web application becomes overly complex | -code or usability reviews -SOLID principles |
@@ -87,17 +86,17 @@ graphql
 
 
 ##Impact Analysis
- 	Business
-Environmental
-Financial
-Legal
-End-user
-Standard and legislation
+**Business**
+**Environmental**
+**Financial**
+**Legal**
+**End-user**
+**Standard and legislation**
 
 
-##Development Process
-The development process is planned for approximately 26 weeks.
-Shape up will be used with 5 week cycles, for a total of 5 cycles.
+## Development Process
+### The development process is planned for approximately 26 weeks.
+### Shape up will be used with 5 week cycles, for a total of 5 cycles.
 
 * The concept of using “Get One Piece Done” will be used to familiarize with a Rails app as the first task in the project early-on.
 * Each cycle, a project will be chosen to “shape” out.
@@ -108,8 +107,8 @@ Shape up will be used with 5 week cycles, for a total of 5 cycles.
 
 
 
-##Evaluation
-| Task                                                                  | Evaluation                                             |
+## Evaluation
+| **Task**                                                              | **Evaluation**                                         |
 |-----------------------------------------------------------------------|--------------------------------------------------------|
 | Requirements Document                                                 | Meetings with customers Prioritization of requirements |
 | UI drawings                                                           | Checklist Cognitive walkthrough                        |
@@ -127,8 +126,8 @@ Shape up will be used with 5 week cycles, for a total of 5 cycles.
 |                                                                       |                                                        |
 
 
-##Project Schedule
-| Date                | Document                                           | Details                |
+## Project Schedule
+| **Date**            | **Document**                                       | **Details**            |
 |---------------------|----------------------------------------------------|------------------------|
 | October             | Requirements elicitation and Requirements document |                        |
 |                     | Report 1                                           |                        |
