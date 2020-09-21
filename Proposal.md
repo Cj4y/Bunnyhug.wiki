@@ -1,4 +1,5 @@
-Capstone Project SEG 4910 & SEG 4911 Fall
+# Capstone Project
+SEG 4910 & SEG 4911 Fall
 Cheryl Tollola
 8317298
 BASc Software Engineering (CO-OP)
@@ -9,7 +10,7 @@ Cheryl Tollola is the project manager, lead software architect and main programm
 I will be responsible for keeping my schedule in check, as well as a clear and documented project structure. As the main programmer, I will handle all front-end, back-end and machine learning programming aspects of the capstone project.
 
 
-Bunnyhug
+## Bunnyhug
 Currently in Canada, there is a market for selling or trading used clothing but currently people are limited to donating to a second-hand store, or to selling in person. The goal is to create a market platform where these sellers and buyers from across the country can interact while the web application platform handles the shipping process.
  
 Buyers will be able to privately instant message the seller to ask them questions, and both users will be able to negotiate the final price of the item, which will then allow the buyer to input their payment information and address. Finally, a prepaid shipping label will be generated for the seller to send their item.
@@ -23,8 +24,8 @@ The target user base is normal people, Instagram fashion influencers selling old
  
 
 
-##Customers
-###Ameya Bongale
+## Customers
+### Ameya Bongale
 “User”
 bameya1990@gmail.com
 Who is a systems engineer and worked on business operations at Amazon.
@@ -32,7 +33,7 @@ Who is a systems engineer and worked on business operations at Amazon.
  
 and 
  
-###Yask Srivastava 
+### Yask Srivastava 
 yask123@gmail.com
 Who is a software developer at Shopify.
 “Domain expert”
