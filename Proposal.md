@@ -5,9 +5,11 @@
 BASc Software Engineering (CO-OP)
 
 
+
 ## Roles
 Cheryl Tollola is the project manager, lead software architect and main programmer.
 I will be responsible for keeping my schedule in check, as well as a clear and documented project structure. As the main programmer, I will handle all front-end, back-end and machine learning programming aspects of the capstone project.
+
 
 
 ## Bunnyhug
@@ -43,6 +45,8 @@ Who is a software developer at Shopify.
 
 _*The beta-tester agreement will be sent shortly by email._
 
+
+
 ## Schedule
 ### Meetings are weekly “in person” meetings
 (In person for Ameya, video conferencing with Yask)
@@ -73,9 +77,11 @@ Python - most common machine learning libraries
 Git
 Amazon AWS
 graphql
-### *However, this may change to meet the project requirements, or due to development constraints
+_*However, this may change to meet the project requirements, or due to development constraints._
 
  
+
+
 ## Engineering challenges and risks
 | **Challenge/ risk** | **How to  address it** |
 |-|-|
@@ -129,6 +135,7 @@ graphql
 |                                                                       |                                                        |
 
 
+
 ## Project Schedule
 | **Date**            | **Document**                                       | **Details**            |
 |---------------------|----------------------------------------------------|------------------------|
@@ -146,6 +153,7 @@ graphql
 | *(More to be added) |                                                    |                        |
 |                     |                                                    |                        |
 |                     |                                                    |                        |
+
 
 ## References
 https://www.thredup.com/resale/
