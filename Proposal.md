@@ -97,10 +97,7 @@ _*However, this may change to meet the project requirements, or due to developme
 
 ## Impact Analysis
 **Business**
-* Currently, Depop and Poshmark are major players for clothing resale in Canada
-* They are currently not popular, and put Canadian customers at a disadvantage to American customers due to higher shipping and handling charges
 
-![Opportunity in the clothing resale market](https://github.com/Cj4y/Bunnyhug/blob/master/graph1.PNG)
 **Environmental**
 
 **Financial**
