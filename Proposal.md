@@ -88,7 +88,7 @@ graphql
 
 
 
-##Impact Analysis
+## Impact Analysis
 **Business**
 **Environmental**
 **Financial**
