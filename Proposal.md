@@ -143,6 +143,6 @@ graphql
 |                     |                                                    |                        |
 |                     |                                                    |                        |
 
-##References
+## References
 https://www.thredup.com/resale/
 
