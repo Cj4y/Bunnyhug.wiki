@@ -97,6 +97,9 @@ _*However, this may change to meet the project requirements, or due to developme
 
 ## Impact Analysis
 **Business**
+* Currently, Depop and Poshmark are major players for clothing resale in Canada
+* They are currently not popular, and put Canadian customers at a disadvantage to American customers due to higher shipping and handling charges
+
 
 **Environmental**
 
@@ -105,8 +108,12 @@ _*However, this may change to meet the project requirements, or due to developme
 **Legal**
 
 **End-user**
-
+* Create a user interface that emphasizes photo listings of clothing items
+* 
 **Standard and legislation**
+* This will not be implemented in this scope
+* However, the issues with lost packages, or people selling fake or inaccurate products are an issue
+* The laws of sale, return and sending of products must follow the laws of the Canadian government
 
 
 
