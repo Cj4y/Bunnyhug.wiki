@@ -75,7 +75,7 @@ At this point, the known technologies/ programming languages to be used are:
 * Elastic search
 * Python - most common machine learning libraries
 * Git
-* Amazon AWS
+* Heroku/ AWS/ Google cloud
 * graphql
 
 _*However, this may change to meet the project requirements, or due to development constraints._
