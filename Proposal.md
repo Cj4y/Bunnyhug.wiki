@@ -97,32 +97,60 @@ _*However, this may change to meet the project requirements, or due to developme
 
 
 
-## Impact Analysis
+## Impact Analysis (Liabilities)
+_"The system" refers to the web application, "Bunnyhug"_
+
 **Business**
+Benefits:
+* Able to record how much traffic the website receives, and collect metrics on buyer and seller behaviour
+Liability:
+* Privacy and security of user accounts
+
 
 **Environmental**
+Benefit:
+* There will be a new web-based option for the Canadian public to buy or sell second-hand clothing
+Liability:
+* If the web application is too similar to existing competitors, it will not stand out from the competition
 
 **Financial**
+Benefit:
+* There is no need for a physical location to store clothing, since it is a direct service between a second-hand clothing seller, and a buyer
+* The product will provide more competitive posting (of a item) fees and shipping prices compared to all non-Canadian competitors
+Liability:
+* The system must accurately handle transactions between buyers and sellers, or there will be legal and financial problems
+
 
 **Legal**
+Benefit: 
+* The system will filter out fake items ie: Photos of products from AliExpress
+Liability:
+* Inaccuracies in filtering, flagging too many ads as fake listings
+* Security of handling user accounts, and attached sensitive information
 
 **End-user**
-* Create a user interface that emphasizes photo listings of clothing items
-* 
+Benefit:
+* The system creates a focused, photo-first marketplace for second-hand clothing resale
+* The web application has a seamless system to allow for a seller to first advertise an item, confirm a sale, and print a label to ship their item
+* Second-hand clothing buyers will find product recommendations based on their personal style and browsing behaviour
+* The search function will list items searched for accurately
+* The computer vision will help the seller identify the category of the item that they are selling
+Liability:
+* If the web application is hard to use and understand from a buyer or seller point of view
+* There could be a mismatch on how, or if buyers and sellers of similar interests could find each other
+* If the computer vision is too invasive or inaccurate to use
+
+
 **Standard and legislation**
-* This will not be implemented in this scope
+Liability:
+* This will not be implemented in the scope of this project
 * However, the issues with lost packages, or people selling fake or inaccurate products are an issue
 * The laws of sale, return and sending of products must follow the laws of the Canadian government
 
-• Proposed: by some stakeholder
-• Approved: part of baseline, committed to implement
-• Rejected: after evaluation
-• Implemented: designed and implemented
-• Verified: Relevant tests have passed
-• Deleted: Removed from list
 
 ## Development Process
 **The development process is planned for approximately 26 weeks.**
+
 **Shape up will be used with 5 week cycles, for a total of 5 cycles.**
 
 * The concept of using “Get One Piece Done” will be used to familiarize with a Rails app as the first task in the project early-on.
