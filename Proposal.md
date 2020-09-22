@@ -8,7 +8,7 @@ BASc Software Engineering (CO-OP)
 
 ## Roles
 Cheryl Tollola is the project manager, lead software architect and main programmer.
-I will be responsible for keeping my schedule in check, as well as a clear and documented project structure. As the main programmer, I will handle all front-end, back-end and machine learning programming aspects of the capstone project.
+I will be responsible for keeping my schedule in check, as well as a clear and documented project structure. As the main programmer, I will handle all front-end, back-end, search and machine learning programming aspects of the capstone project.
 
 
 
