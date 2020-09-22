@@ -80,6 +80,7 @@ At this point, the known technologies/ programming languages to be used are:
 * Git
 * Heroku/ AWS/ Google cloud
 * graphql
+* Firebase auth
 
 _*However, this may change to meet the project requirements, or due to development constraints._
 
