@@ -21,7 +21,7 @@ Listings posted by sellers will be able to be filtered by gender, category, bran
  
 There will be a machine learning aspect to suggest different sellers to the users based on their behaviour on the website. For example, they usually look at a specific brand, clothing category, or price range. There will be a front-end and back-end, and the technologies will be chosen based on what will fit the requirements. It will be designed to be used on computer and mobile browsers.
  
-The target user base is normal people, Instagram fashion influencers selling old clothes or clothes they receive from sponsors, and small second-hand or consignment store owners who have their businesses online, or in person. The graphs below describe the market opportunity.
+The target user base is normal people, Instagram fashion influencers selling old clothes or clothes they receive from sponsors, and small second-hand or consignment store owners who have their businesses online, or in person. The online clothing resale market is predicted to overcome the traditional thrift and donation segment by 2024. The graphs below further describes the market opportunity 
 
  ![Opportunity in the clothing resale market](https://github.com/Cj4y/Bunnyhug/blob/master/graph1.PNG)
 
