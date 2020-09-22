@@ -84,16 +84,15 @@ _*However, this may change to meet the project requirements, or due to developme
 
 
 ## Engineering challenges and risks
-| **Challenge/ risk** | **How to  address it** |
-|-|-|
-| Difficulty integrating different technologies with the short amount of time, and lack of other developers | -research existing apis or method 
--reduce the requirements  -search for advice from experienced developers |
-| The web application becomes overly complex | -code or usability reviews
--SOLID principles |
-| First time using React and Rail in a meaningful way | -write some small test programs 
--see a expert if stuck too long |
-| (*More to be added) #TODO |  |
-|  |  |
+| **Challenge/ risk**                                                                                           | **How to  address it **                                                                                        |
+|-----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| Difficulty integrating different technologies with the short amount of time, and lack of other developers | -research existing apis or method -reduce the requirements  -search for advice from experienced developers |
+| The web application becomes overly complex                                                                | -code or usability reviews -SOLID principles                                                               |
+| First time using React and Rail in a meaningful way                                                       | -write some small test programs -see a expert if stuck too long                                            |
+| (*More to be added) #TODO                                                                                 |                                                                                                            |
+|                                                                                                           |                                                                                                            |
+|                                                                                                           |                                                                                                            |
+|                                                                                                           |                                                                                                            |
 
 
 
