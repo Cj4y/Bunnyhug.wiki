@@ -162,7 +162,7 @@ Liability:
 ## Development Process
 **The development process is planned for approximately 26 weeks.**
 
-**Shape up will be used with 5 week cycles, for a total of 5 cycles.**
+**Shape Up will be used with 5 week cycles, for a total of 5 cycles.**
 
 * The concept of using “Get One Piece Done” will be used to familiarize with a Rails app as the first task in the project early-on.
 * Each cycle, a project will be chosen to “shape” out.
