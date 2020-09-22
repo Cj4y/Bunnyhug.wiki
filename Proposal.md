@@ -186,7 +186,7 @@ Liability:
 | Allow user to authenticate in 30 seconds                              | Cognitive walkthrough                                  |
 | Allow a user registration in 15 seconds                               | Cognitive walkthrough                                  |
 | Allow an upload of a listing in 2 seconds                             | Cognitive walkthrough                                  |
-| Allow user to sort 100 listings in 7 seconds                          | Cognitive walkthrough                                  |
+| Allow user to sort 100 listings in 2 seconds                          | Cognitive walkthrough                                  |
 | Allow user to use 5 filters at the same time                          | Cognitive walkthrough                                  |
 | Allow a search results from 100 listings to be retrieved in 7 seconds | Cognitive walkthrough                                  |
 | Display similar product suggestions in 5 seconds                      | Cognitive walkthrough                                  |
