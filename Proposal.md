@@ -102,7 +102,7 @@ _"The system" refers to the web application, "Bunnyhug"_
 
 **Business**
 
-Benefits:
+Benefit:
 * Able to record how much traffic the website receives, and collect metrics on buyer and seller behaviour
 
 Liability:
