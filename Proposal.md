@@ -112,7 +112,12 @@ _*However, this may change to meet the project requirements, or due to developme
 * However, the issues with lost packages, or people selling fake or inaccurate products are an issue
 * The laws of sale, return and sending of products must follow the laws of the Canadian government
 
-
+• Proposed: by some stakeholder
+• Approved: part of baseline, committed to implement
+• Rejected: after evaluation
+• Implemented: designed and implemented
+• Verified: Relevant tests have passed
+• Deleted: Removed from list
 
 ## Development Process
 **The development process is planned for approximately 26 weeks.**
