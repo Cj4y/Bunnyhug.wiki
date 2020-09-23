@@ -26,6 +26,35 @@ The target user base is normal people, Instagram fashion influencers selling old
 
  ![Opportunity in the clothing resale market](https://github.com/Cj4y/Bunnyhug/blob/master/graph1.PNG)
 
+## Prioritization of Product Objectives (MoSCoW Prioritization)
+
+To further refine the product objectives as development takes place, this table will be updated regularly.
+
+M (must have) | S (should have) | C (could have) | W (will not have)
+
+
+| **Objective**                                                               | **Prioritization** |
+|-------------------------------------------------------------------------|----------------|
+| Display of all listings on the website                                  | M              |
+| Manipulation and filtering of listing                                   | M              |
+| User able to post a listing                                             | M              |
+| User accounts                                                           | M              |
+| Storage of user information                                             | M              |
+| One-to-one instant messaging between buyer and seller                   | M              |
+| Buyer able to request a price change                                    | M              |
+| Seller able to accept/ reject buyer’s price change                      | M              |
+| Singular listing page                                                   | M              |
+| Generate shipping label                                                 | M              |
+| Payment page                                                            | M              |
+| Search                                                                  | S              |
+| Computer vision to define basic features in an uploaded listing photo   | S              |
+| Suggest similar products to buyer                                       | S              |
+| Filter out fake images with machine learning technique                  | C              |
+| Suggest similar sellers to buyer                                        | C              |
+| Web application works on computer browsers (Chrome, Firefox)            | M              |
+| Web application works on mobile browser (Chrome, Safari)                | C              |
+
+
 
 ## Customers
 ### Ameya Bongale
