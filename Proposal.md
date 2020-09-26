@@ -3,7 +3,7 @@
 ### Cheryl Tollola
 8317298
 BASc Software Engineering (CO-OP)
-
+**See end for meeting notes**
 
 
 ## Roles
@@ -65,7 +65,6 @@ Who is a systems engineer and worked on business operations at Amazon.
 
 [LinkedIn link](https://www.linkedin.com/in/ameyabongale/)
  
-and 
  
 ### Yask Srivastava 
 yask123@gmail.com
@@ -75,7 +74,13 @@ Who is a software developer at Shopify.
 
 [GitHub link](https://github.com/yask123)
 
-_*The beta-tester agreement will be sent shortly by email._
+## Supervisor
+### Miguel Garzon
+mgarzon@uottawa.ca
+
+Professor at uOttawa
+Supervisor of SEG4910, SEG4911
+
 
 
 
@@ -86,6 +91,7 @@ _*The beta-tester agreement will be sent shortly by email._
 |--------------------|--------------------------------------------------------------------------|
 | Sept. 21           | Project proposal phase Requirements and Elicitation                      |
 | Sept 26            | Programming milestone (Rails app, “Get One Done”)                        |
+| Oct 1              | Status meeting with supervisor                                           |
 | Oct 6              | Project requirements phase Shaping for cycle 1 Programming readjustments |
 | Oct 27             | Programming milestone Evaluation                                         |
 | Nov 10             | Shaping for cycle 2  Programming readjustments                           |
@@ -247,4 +253,8 @@ Liability:
 
 ## References
 https://www.thredup.com/resale/
+
+
+## Meeting notes
+Team, Client Supervisor
 
