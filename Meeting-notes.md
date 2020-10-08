@@ -4,8 +4,4 @@ Clients: Yask, Ameya
 
 Supervisor: Professor Miguel Garzon
 
-Meeting 1 with Yask:
--followed the client advice to start project with a small rails app
-
-Meeting 1 with Ameya
--will have searchable category suggestions on filters (ie: auto-complete)
+[See meeting notes](https://docs.google.com/document/d/1yYOa656nIEVd7R6eUlaK-jUBmGIYTrjat84k2LgZ0Yk/edit?usp=sharing)
