@@ -238,7 +238,7 @@ Liability:
 |---------------------|----------------------------------------------------|------------------------|
 | October             | Requirements elicitation and Requirements document |                        |
 |                     | Report 1                                           |                        |
-| November            | Design document first version                      |                        |
+| November            | Design document first version    [Data Model](https://github.com/Cj4y/Bunnyhug/wiki/Data-Model) [Breadboard](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard)                  |                        |
 |                     | Report 2                                           |                        |
 | December            | Report 3                                           |                        |
 | January             | Report 4                                           |                        |
