@@ -6,7 +6,7 @@ Cycle 1:
 Cycle 2:
 [Breadboard v2](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard)
 
-[Data Model](https://github.com/Cj4y/Bunnyhug/wiki/Data Model)
+[Data Model](https://github.com/Cj4y/Bunnyhug/wiki/Data-Model)
 
 Shaping:
 -Testing Data Model (DB) accepted as task
