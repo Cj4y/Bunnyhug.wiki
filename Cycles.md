@@ -7,6 +7,6 @@ Cycle 2:
 [Breadboard v2]()
 
 [Data Model]()
-Shaping:
 
-Testing Data Model (DB) accepted as task
+Shaping:
+-Testing Data Model (DB) accepted as task
