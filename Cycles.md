@@ -4,9 +4,9 @@ Cycle 1:
 [Shaping](https://docs.google.com/document/d/1qRB2kx53qGYxOhEzCSiA1noLmeQIZEzV4-O7tGJZttw/edit?usp=sharing)
 
 Cycle 2:
-[Breadboard v2]()
+[Breadboard v2](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard)
 
-[Data Model]()
+[Data Model](https://github.com/Cj4y/Bunnyhug/wiki/Data_Model)
 
 Shaping:
 -Testing Data Model (DB) accepted as task
