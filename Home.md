@@ -1,6 +1,7 @@
 Welcome to the Bunnyhug wiki!
 
 * [Proposal](https://github.com/Cj4y/Bunnyhug/wiki/Proposal)
+* [Status Report for Semester I](https://github.com/Cj4y/Bunnyhug/wiki/Status-Report-for-Semester-I)
 * [Cycles](https://github.com/Cj4y/Bunnyhug/wiki/Cycles)
 * [Meeting notes](https://github.com/Cj4y/Bunnyhug/wiki/Meeting-notes)
 * [Data Model](https://github.com/Cj4y/Bunnyhug/wiki/Data-Model)
