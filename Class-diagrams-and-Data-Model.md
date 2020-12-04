@@ -1,4 +1,7 @@
+## Class diagram version 1
 ![## Class diagram version 1](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v1.PNG)
+
+## Class diagram version 2
 ![## Class diagram version 2](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
 
 [Data model first pdf version](https://drive.google.com/file/d/1MzImI3fpaZ-u20Bs86u-ddOY79IOS7jC/view?usp=sharing)
