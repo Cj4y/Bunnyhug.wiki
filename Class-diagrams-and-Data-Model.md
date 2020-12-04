@@ -4,7 +4,8 @@
 # Class diagram version 2
 ![## Class diagram version 2](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
 
-##Data model information
+# Data model information
+
 [Data model first pdf version](https://drive.google.com/file/d/1MzImI3fpaZ-u20Bs86u-ddOY79IOS7jC/view?usp=sharing)
 
 ## [Initial Relationships mockup](https://docs.google.com/document/d/1BnvK0ZKscxgocoJiYAfJzik7heWX_Cf5BVGGWhcM8Mc/edit?usp=sharing)
