@@ -3,6 +3,10 @@
 
 # Class diagram version 2
 ![## Class diagram version 2](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
+> ## Explanation of changes
+* Rails save unique "id" 's per object as an integer type
+* Changes were made after better understanding of Rail`s Active Record
+
 
 # Data model information
 
