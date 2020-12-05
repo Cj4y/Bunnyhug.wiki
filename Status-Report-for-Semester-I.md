@@ -56,37 +56,44 @@ Sign up screen
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/password_valid.PNG)
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/validation_bunhug.PNG)
 
-## In short
-Task
-Priority
-Complete
-User accounts (create, edit, delete, admin type)
-M
-Yes, with test
-User authentication 
-M
-Partial, with test
-Authorization
-M
-Partial, errors
-Listing (create, edit, delete, show), for Seller
-M
-Yes, no UI
-Listing display for Buyer
-M
-No
-Filtering Listings
-M
-No
-Order of buyer (create, edit, delete, show)
-M
-No
-Cart
-M
-Partial
-Filter inactive Listings
-M
-Yes
+## In short, what was expected this semester before the presentation (see last section of this document for tasks for the rest of December)
+| Task                                             | Priority | Complete        |
+|--------------------------------------------------|----------|-----------------|
+| User accounts (create, edit, delete, admin type) | M        | Yes, with test  |
+| User authentication                              | M        | Yes, with test  |
+| Authorization                                    | M        | Partial, errors |
+| Listing (create, edit, delete, show), for Seller | M        | Yes, no UI      |
+| Listing display for Buyer                        | M        | No              |
+| Filtering Listings                               | M        | No              |
+| Order of buyer (create, edit, delete, show)      | M        | No              |
+| Cart                                             | M        | Partial         |
+| Filter inactive listings                         | M        | Yes             |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
+|                                                  |          |                 |
 
 ### Installations: 
 >* Ruby language.
@@ -98,42 +105,43 @@ Yes
 
 ## Summary of issues considered and resolved
 > See [Issues](https://github.com/Cj4y/Bunnyhug/projects)| Issue | Solution |
-|-|-|
-| Windows system for Linux (WSL) has too many issues for Ruby on Rails development | Use a remote server (Hetzner) with a non-default port remotely over ssh in Visual Studio Code Secured port connections with firewall |
-| Which database solution to use? | Whichever works at this point in development Secured MySQL database after trying PostgreSQL |
-| Implemented custom authentication | Switched over to Devise since it is too complicated to deal with custom authentication |
-| Spent too much time on Ruby, Rails and React tutorials | A better workflow is needed, and was developed by the beginning of December after becoming familiar with language, development and testing tools Follow the issue tracking |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |                                                                         |                                                                                                                                                                            
+| Issue                                                                            | Solution                                                                                                                                                                   |
+|----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Windows system for Linux (WSL) has too many issues for Ruby on Rails development | Use a remote server (Hetzner) with a non-default port remotely over ssh in Visual Studio Code Secured port connections with firewall                                       |
+| Which database solution to use?                                                  | Whichever works at this point in development Secured MySQL database after trying PostgreSQL                                                                                |
+| Implemented custom authentication                                                | Switched over to Devise since it is too complicated to deal with custom authentication                                                                                     |
+| Spent too much time on Ruby, Rails and React tutorials                           | A better workflow is needed, and was developed by the beginning of December after becoming familiar with language, development and testing tools Follow the issue tracking |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |
+|                                                                                  |                                                                                                                                                                            |                                                               |                                                                                                                                                                            
 
 
 ## Key requirements and technical challenges that have required discussion
