@@ -21,7 +21,7 @@ Model
 * Validation of User, testing custom authorization, helper and session
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/custom_auth_testhelper.PNG)
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/custom_auth_session.PNG)
-* [Model Relationships mockup] (https://github.com/Cj4y/Bunnyhug/blob/master/model_relationships_v2.txt)
+* [Model Relationships mockup based on ActiveRecord syntax](https://github.com/Cj4y/Bunnyhug/blob/master/model_relationships_v2.txt)
 * Migration of other classes that are not yet implemented and need to be changed
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/successful_migration.PNG)
 
