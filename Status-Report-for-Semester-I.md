@@ -1,7 +1,9 @@
 # Summary of the work completed
 
 ## Cycle 1 Summary:
-* Cycle 1:  pitch, breadboard, class diagram
+* Cycle 1:  pitch, [Breadboard](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard), class diagram
+![Class diagram](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v1.PNG)
+
 * Completed the react example app, and g-one-done app to familiarize with Ruby on Rails and React
 * Listing (add, delete, show, edit) functionality
 * Testing of listing controller and model
@@ -216,8 +218,8 @@ Total hours
 * [Proposal](https://github.com/Cj4y/Bunnyhug/wiki/Proposal)
  
 ## Status Tracking
-> > To check the status of requirements see [Requirements](https://docs.google.com/document/d/17YE6KGsO0bgrSybgAEzgey409YD4jtOrBdn7RDiNp7Q/edit)
-
+> To check the status of requirements see [Requirements](https://docs.google.com/document/d/17YE6KGsO0bgrSybgAEzgey409YD4jtOrBdn7RDiNp7Q/edit)
+> See also [Issues](https://github.com/Cj4y/Bunnyhug/issues)
 Not everything was achieved for the first semester, due to the challenges faced resulting in a loss of development time. The main losses were
  
 ## Plans for the next semester 
