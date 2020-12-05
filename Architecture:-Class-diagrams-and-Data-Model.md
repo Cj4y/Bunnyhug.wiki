@@ -1,3 +1,7 @@
+# MVC Architecture of a Rails application
+> Bunnyhug applies the same concept
+![Rails MVC architecture](https://github.com/Cj4y/Bunnyhug/blob/master/rails_arch.png)
+
 # Class diagram version 1
 ![## Class diagram version 1](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v1.PNG)
 
