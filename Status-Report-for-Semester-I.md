@@ -1,7 +1,7 @@
 # Summary of the work completed
 
 ## Cycle 1 Summary:
-* Cycle 1:  pitch, [Breadboard](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard), class diagram
+* Cycle 1:  [Pitch/ shaping](https://docs.google.com/document/d/1qRB2kx53qGYxOhEzCSiA1noLmeQIZEzV4-O7tGJZttw/edit?usp=sharing), [Breadboard version 1](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard), class diagram
 ![Class diagram](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v1.PNG)
 
 * Completed the react example app, and g-one-done app to familiarize with Ruby on Rails and React
@@ -18,7 +18,8 @@
 ![]().
 
 ## Cycle 2 Summary:
-* Cycle 2: pitch, breadboard version 2, fat marker sketches, class diagram version 2
+* Cycle 2: [Shaping](https://github.com/Cj4y/Bunnyhug/wiki/Cycles), [breadboard version 2](https://github.com/Cj4y/Bunnyhug/blob/master/breadboard2.PNG), fat marker sketches, class diagram version 2
+![Fat markers v1](https://github.com/Cj4y/Bunnyhug/blob/master/fatmarkers_v1.PNG)
 * Listing - changed data stored
 * Implemented Devise for user authentication which is more
 * Changed Listing and User UI to use React 
