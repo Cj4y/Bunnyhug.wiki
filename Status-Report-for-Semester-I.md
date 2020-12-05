@@ -1,4 +1,5 @@
 # Summary of the work completed
+
 ## Cycle 1 Summary:
 * Cycle 1:  pitch, breadboard, class diagram
 * Completed the react example app, and g-one-done app to familiarize with Ruby on Rails and React
@@ -13,8 +14,8 @@
 * Display of User login, logout
 * Validation of User
 ![]().
-## Cycle 2 Summary:
 
+## Cycle 2 Summary:
 * Cycle 2: pitch, breadboard version 2, fat marker sketches, class diagram version 2
 * Listing - changed data stored
 * Implemented Devise for user authentication which is more
@@ -79,15 +80,17 @@ A better workflow is needed, and was developed by the beginning of December afte
 
  
 ## Key requirements and technical challenges that have required discussion
-### Storage of data
-* Prioritize back-end logic over user interface
-### Computer vision requirement
-* Warning from Wassim that it could be challenging
-* Redefined the requirement to include only colour detection and background removal
-### Internal system of blacklisting users
-* A field for blacklisting users was added to a listing
-### Are users able to deactivate their Listings
-* Added a field to Listing for seller to toggle if their Listing is active or not
+> ### Storage of data
+> * Prioritize back-end logic over user interface
+> ### Computer vision requirement
+> * Warning from Wassim that it could be challenging
+> * Redefined the requirement to include only colour detection and background removal
+> ### Internal system of blacklisting users
+> * A field for blacklisting users was added to a listing
+> ### Are users able to deactivate their Listings
+> * Added a field to Listing for seller to toggle if their Listing is active or not
+
+
 
 ## Time spent on the project
 Contribution
