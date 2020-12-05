@@ -77,11 +77,8 @@ Switched over to Devise since it is too complicated to deal with custom authenti
 Spent too much time on Ruby, Rails and React tutorials
 A better workflow is needed, and was developed by the beginning of December after becoming familiar with language, development and testing tools
 
-
-
-
  
-Key requirements and technical challenges that have required discussion
+## Key requirements and technical challenges that have required discussion
 Storage of data
 * Prioritize back-end logic over user interface
 Computer vision requirement
@@ -169,9 +166,13 @@ Meeting 5 with Ameya
 10 minutes
 Total hours
 72 hours and 40 minutes
+
+
 ## Interactions with customers, users and others
+
 ### Main contributions
 * for more details see [Meetings notes](https://docs.google.com/document/d/1yYOa656nIEVd7R6eUlaK-jUBmGIYTrjat84k2LgZ0Yk/edit)
+
 ### Ameya (4 meetings):
 * Suggested ”rss feed” style page for styles - put in can have requirements
 * Simplify, don't have people pick their styles on their profile
@@ -181,22 +182,28 @@ Total hours
 * A needed feature would be the ability to flag inappropriate posts
 * There should be some kind of internal system to blacklist users, as an example, these can be users who do not send items that were as advertised, or post inappropriate listings
 * This discussion led to a change in requirements, and adding an administrator-type user that is able to see how many listings are on the website, that will have the ability to see further functions in the future
+
 ### Yask (4 meetings):
 * GraphQL can be implemented
 * Do a small rails app in a weekend to get started
 * MySQL is acceptable to use, focus on implementation rather than perfect environment setup
+
 ### Professor Garzon (2 meetings):
 * Keep meetings notes, task tracking organized from the beginning
 * Reach out to Wassim for ML or computer vision suggestions
 * Have login and listing for demo in the first presentation
+
 ### Wassim (Teaching assistant) (1 meetings):
 * Reviewed the first presentation
 * Applying computer vision is not simple (this is his research topic)
 * This led to defining the task of adding computer vision as image processing, to autofill simple categories when a user uploads a photo of a listing such as colour and item type
  
 ### Emma Hamilton (end-user, costume designer) (1 meeting):
-* 
-Links to documents - Wiki 
+* Suggested a trending tags page where sellers can find trends on based on website traffic to market their items more effectively: Ie: #cottagecore
+* Resulted in an addition of a requirement of S, “should do” priority
+
+
+## Links to documents - Wiki 
 * [Architecture: Class diagrams and Data Model](https://github.com/Cj4y/Bunnyhug/wiki/Architecture:-Class-diagrams-and-Data-Model)
 * [Meeting notes](https://github.com/Cj4y/Bunnyhug/wiki/Meeting-notes)
 * [Requirements](https://github.com/Cj4y/Bunnyhug/wiki/Requirements)
@@ -204,10 +211,10 @@ Links to documents - Wiki
 * [Cycles](https://github.com/Cj4y/Bunnyhug/wiki/Cycles)
 * [Proposal](https://github.com/Cj4y/Bunnyhug/wiki/Proposal)
  
-Status Tracking
+## Status Tracking
 Not everything was achieved for the first semester, due to the challenges faced resulting in a loss of development time. The main losses were
  
-Plans for the next semester 
+## Plans for the next semester 
 > Below are the proposed cycle pitches
  
 Date
