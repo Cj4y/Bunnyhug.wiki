@@ -6,7 +6,10 @@
 * Completed the react example app, and g-one-done app to familiarize with Ruby on Rails and React
 * Listing (add, delete, show, edit) functionality
 * Testing of listing controller and model
-![]().
+Controller
+![](https://github.com/Cj4y/Bunnyhug/blob/master/listing_controller_test.PNG)
+Model
+![](https://github.com/Cj4y/Bunnyhug/blob/master/listing_model_test.PNG)
 * Seed database with fake data for Listing and User
 * Validation of Listing:  price is >$ 0.01, image is .jpg, .png, .gif only
 ![]().
@@ -39,7 +42,7 @@ Breadboard version 2
 * Seed database with fake Listing and User data
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/bunhug_seed.PNG).
 * Add error messages logic (unauthorized  401) and UI
-![](https://github.com/Cj4y/Bunnyhug/blob/master/testing_create_400%20fail.PNG)
+![]()
 
 ## In short
 Task
