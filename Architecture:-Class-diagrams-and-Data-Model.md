@@ -1,5 +1,5 @@
 # MVC Architecture of a Rails application
-> Bunnyhug applies the same concept
+> Bunnyhug applies the MVC as per the diagram below
 ![Rails MVC architecture](https://github.com/Cj4y/Bunnyhug/blob/master/rails_arch.png)
 
 # Class diagram version 1
