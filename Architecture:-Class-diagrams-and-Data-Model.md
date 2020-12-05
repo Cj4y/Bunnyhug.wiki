@@ -1,5 +1,5 @@
 # MVC Architecture of a Rails application
-> Bunnyhug applies the MVC as per the diagram below
+> Bunnyhug applies the Model View Controller design model as per the diagram below
 ![Rails MVC architecture](https://github.com/Cj4y/Bunnyhug/blob/master/rails_arch.png)
 
 Typical Rails application architecture diagram: https://medium.com/the-renaissance-developer/ruby-on-rails-http-mvc-and-routes-f02215a46a84
