@@ -1,8 +1,8 @@
 # Summary of the work completed
 
 ## Cycle 1 Summary:
-* Cycle 1:  [Pitch/ shaping](https://docs.google.com/document/d/1qRB2kx53qGYxOhEzCSiA1noLmeQIZEzV4-O7tGJZttw/edit?usp=sharing), [Breadboard version 1](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard), class diagram
-![Class diagram](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v1.PNG)
+* Cycle 1:  [Pitch/ shaping](https://docs.google.com/document/d/1qRB2kx53qGYxOhEzCSiA1noLmeQIZEzV4-O7tGJZttw/edit?usp=sharing), [Breadboard version 1](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard), 
+[Class diagram version 1](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v1.PNG)
 
 * Completed the react example app, and g-one-done app to familiarize with Ruby on Rails and React
 * Listing (add, delete, show, edit) functionality
@@ -18,8 +18,15 @@
 ![]().
 
 ## Cycle 2 Summary:
-* Cycle 2: [Shaping](https://github.com/Cj4y/Bunnyhug/wiki/Cycles), [breadboard version 2](https://github.com/Cj4y/Bunnyhug/blob/master/breadboard2.PNG), fat marker sketches, class diagram version 2
+* Cycle 2: [Shaping](https://github.com/Cj4y/Bunnyhug/wiki/Cycles), 
+Breadboard version 2
+![breadboard version 2](https://github.com/Cj4y/Bunnyhug/blob/master/breadboard2.PNG), fat marker sketches, class diagram version 2
+### Fat marker sketches
 ![Fat markers v1](https://github.com/Cj4y/Bunnyhug/blob/master/fatmarkers_v1.PNG)
+
+### Class diagram version 2
+[Class diagram version 1](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
+
 * Listing - changed data stored
 * Implemented Devise for user authentication which is more
 * Changed Listing and User UI to use React 
@@ -236,6 +243,7 @@ Not everything was achieved for the first semester, due to the challenges faced 
 |          | Add UI for Listing display (homepage)                                                                       | M        |
 |          | Add ability to add listings to favourites                                                                   | M        |
 | January  | Allow user to view their favourite listings                                                                 | M        |
+|          | Complete fat marker sketches                                                                         | S        |
 |          | Add instant messaging functionality                                                                         | S        |
 |          | Add submission of offers (price for an item) by seller and acceptance/ rejection of offers from buyers      | M        |
 |          | Add fake data                                                                                               | M        |
