@@ -22,6 +22,7 @@
 * Changed Listing and User UI to use React 
 * Seed database with fake Listing and User data
 ![]().
+* Add error messages logic and UI
 
 ## In short
 Task
