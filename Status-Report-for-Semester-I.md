@@ -56,7 +56,9 @@ Sign up screen
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/password_valid.PNG)
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/validation_bunhug.PNG)
 
-## In short, what was expected this semester before the presentation (see last section of this document for tasks for the rest of December)
+> ## In short, what was expected this semester before the presentation 
+
+(see last section of this document for tasks for the rest of December)
 | Task                                             | Priority | Complete        |
 |--------------------------------------------------|----------|-----------------|
 | User accounts (create, edit, delete, admin type) | M        | Yes, with test  |
