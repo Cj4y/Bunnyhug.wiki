@@ -56,9 +56,10 @@ Sign up screen
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/password_valid.PNG)
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/validation_bunhug.PNG)
 
-> ## In short, what was expected this semester before the presentation 
 
-(see last section of this document for tasks for the rest of December)
+## In short, what was expected this semester before the presentation 
+
+* (see last section of this document for tasks for the rest of December)
 | Task                                             | Priority | Complete        |
 |--------------------------------------------------|----------|-----------------|
 | User accounts (create, edit, delete, admin type) | M        | Yes, with test  |
@@ -118,6 +119,7 @@ Sign up screen
 |                                                                                  |                                                                                                                                                                                      |
 |                                                                                  |                                                                                                                                                                                      |
 |                                                                                  |                                                                                                                                                                                      |
+
 
 ## Key requirements and technical challenges that have required discussion
 > ### Storage of data
@@ -214,11 +216,13 @@ Sign up screen
 * [Cycles](https://github.com/Cj4y/Bunnyhug/wiki/Cycles)
 * [Proposal](https://github.com/Cj4y/Bunnyhug/wiki/Proposal)
  
+
 ## Status Tracking
 > To check the status of requirements see [Requirements](https://docs.google.com/document/d/17YE6KGsO0bgrSybgAEzgey409YD4jtOrBdn7RDiNp7Q/edit)
 > See also [Issues](https://github.com/Cj4y/Bunnyhug/issues)
 Not everything was achieved for the first semester, due to the challenges faced resulting in a loss of development time. The main losses were
  
+
 ## Plans for the next semester 
 > Below are the proposed cycle pitches
 * Meetings with clients are held approximately once a week
