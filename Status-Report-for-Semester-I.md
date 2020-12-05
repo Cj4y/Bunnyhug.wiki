@@ -27,13 +27,16 @@ Model
 
 ## Cycle 2 Summary:
 * Cycle 2: [Shaping](https://github.com/Cj4y/Bunnyhug/wiki/Cycles), 
-Breadboard version 2
-![breadboard version 2](https://github.com/Cj4y/Bunnyhug/blob/master/breadboard2.PNG), fat marker sketches, class diagram version 2
+Breadboard version 2, fat marker sketches, class diagram version 2
+
 ### Fat marker sketches
 ![Fat markers v1](https://github.com/Cj4y/Bunnyhug/blob/master/fatmarkers_v1.PNG)
 
+### Breadboard version 2
+![breadboard version 2](https://github.com/Cj4y/Bunnyhug/blob/master/breadboard2.PNG)
+
 ### Class diagram version 2
-[Class diagram version 1](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
+![Class diagram version 2](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
 
 * Listing - changed data stored
 * Implemented Devise for user authentication which is more comprehensive, tested, and open-source 
@@ -45,8 +48,7 @@ Sign up screen
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/signup.PNG)
 * Seed database with fake Listing and User data
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/bunhug_seed.PNG).
-* Add error messages logic (unauthorized  401) and UI
-![]()
+* Add error messages logic (including unauthorized  401) and UI validation
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/password_valid.PNG)
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/validation_bunhug.PNG)
 
