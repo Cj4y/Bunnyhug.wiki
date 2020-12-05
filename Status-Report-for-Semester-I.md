@@ -56,22 +56,6 @@ Sign up screen
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/password_valid.PNG)
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/validation_bunhug.PNG)
 
-
-## In short, what was expected this semester before the presentation 
-
-* (see last section of this document for tasks for the rest of December)
-| Task                                             | Priority | Complete        |
-|--------------------------------------------------|----------|-----------------|
-| User accounts (create, edit, delete, admin type) | M        | Yes, with test  |
-| User authentication                              | M        | Yes, with test  |
-| Authorization                                    | M        | Partial, errors |
-| Listing (create, edit, delete, show), for Seller | M        | Yes, no UI      |
-| Listing display for Buyer                        | M        | No              |
-| Filtering Listings                               | M        | No              |
-| Order of buyer (create, edit, delete, show)      | M        | No              |
-| Cart                                             | M        | Partial         |
-| Filter inactive listings                         | M        | Yes             |
-
 ### Installations: 
 >* Ruby language.
 >* Rails framework.
@@ -220,8 +204,21 @@ Sign up screen
 ## Status Tracking
 > To check the status of requirements see [Requirements](https://docs.google.com/document/d/17YE6KGsO0bgrSybgAEzgey409YD4jtOrBdn7RDiNp7Q/edit)
 > See also [Issues](https://github.com/Cj4y/Bunnyhug/issues)
-Not everything was achieved for the first semester, due to the challenges faced resulting in a loss of development time. The main losses were
- 
+Not everything was achieved for the first semester, mainly the filtering of listings due to the challenges faced resulting in a loss of development time. However, tests were completed that were helpful to validate the work completed. The state of completion is as follows.
+
+ ### In short, what was expected this semester before the presentation 
+* (see last section of this document for tasks for the rest of December)
+| Task                                             | Priority | Complete        |
+|--------------------------------------------------|----------|-----------------|
+| User accounts (create, edit, delete, admin type) | M        | Yes, with test  |
+| User authentication                              | M        | Yes, with test  |
+| Authorization                                    | M        | Partial, errors |
+| Listing (create, edit, delete, show), for Seller | M        | Yes, no UI      |
+| Listing display for Buyer                        | M        | No              |
+| Filtering Listings                               | M        | No              |
+| Order of buyer (create, edit, delete, show)      | M        | No              |
+| Cart                                             | M        | Partial         |
+| Filter inactive listings                         | M        | Yes             |
 
 ## Plans for the next semester 
 > Below are the proposed cycle pitches
