@@ -1,8 +1,7 @@
 # Summary of the work completed
 
 ## Cycle 1 Summary:
-* Cycle 1:  [Pitch/ shaping](https://docs.google.com/document/d/1qRB2kx53qGYxOhEzCSiA1noLmeQIZEzV4-O7tGJZttw/edit?usp=sharing), [Breadboard version 1](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard), 
-[Class diagram version 1](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v1.PNG)
+* Cycle 1:  [Pitch/ shaping](https://docs.google.com/document/d/1qRB2kx53qGYxOhEzCSiA1noLmeQIZEzV4-O7tGJZttw/edit?usp=sharing), [Breadboard version 1](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard), [Class diagram version 1](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v1.PNG)
 
 * Completed the react example app, and g-one-done app to familiarize with Ruby on Rails and React
 * Listing (add, delete, show, edit) functionality
@@ -14,8 +13,12 @@
 * Display of Listing and add, delete, edit button UI in plain SCSS
 ![]()
 * Display of User login, logout
-* Validation of User
+![login_v1](https://github.com/Cj4y/Bunnyhug/blob/master/login.PNG)
+* Validation of User, testing custom authorization with helper
 ![]().
+* [Model Relationships mockup] https://github.com/Cj4y/Bunnyhug/blob/master/model_relationships_v2.txt)
+* Migration of other classes that are not yet implemented and need to be changed
+![](https://github.com/Cj4y/Bunnyhug/blob/master/successful_migration.PNG)
 
 ## Cycle 2 Summary:
 * Cycle 2: [Shaping](https://github.com/Cj4y/Bunnyhug/wiki/Cycles), 
@@ -28,11 +31,15 @@ Breadboard version 2
 [Class diagram version 1](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
 
 * Listing - changed data stored
-* Implemented Devise for user authentication which is more
-* Changed Listing and User UI to use React 
+* Implemented Devise for user authentication which is more comprehensive, tested, and open-source 
+* Changed Listing display for seller and User UI to use React 
+![listing display for seller](https://github.com/Cj4y/Bunnyhug/blob/master/listings_list.PNG)
+![](https://github.com/Cj4y/Bunnyhug/blob/master/loginscreen_react.PNG)
+![](https://github.com/Cj4y/Bunnyhug/blob/master/signup.PNG)
 * Seed database with fake Listing and User data
-![]().
+![](https://github.com/Cj4y/Bunnyhug/blob/master/bunhug_seed.PNG).
 * Add error messages logic (unauthorized  401) and UI
+![](https://github.com/Cj4y/Bunnyhug/blob/master/testing_create_400%20fail.PNG)
 
 ## In short
 Task
@@ -70,9 +77,9 @@ Yes
 >* Ruby language.
 >* Rails framework.
 >* JavaScript package manager Yarn.
-* ChromeDriver for automated testing
-* VS code as an editor
-* MySQL database
+> * ChromeDriver for automated testing
+> * VS code as an editor
+> * MySQL database
 
 ## Summary of issues considered and resolved
 > See [Issues](https://github.com/Cj4y/Bunnyhug/projects)
@@ -104,83 +111,43 @@ A better workflow is needed, and was developed by the beginning of December afte
 
 
 ## Time spent on the project
-Contribution
-Time Spent
-Gathering Requirements
-2.5 hours
-Finding clients
-1.5 hours
-Writing proposal
-3 hours
-Problems with setup, using Heroku and development environment
-10 hours
-Set up environment, Docker and remote linux environment
-10 hours
-Learning Ruby
-4 hours
-Learning Ruby on Rails
-5 hours
-Learning vim then switching to vs code
-2 hours
-Design of breadboard version 1
-2 hours
-Meeting 1 with Ameya
-30 minutes
-Meeting 1 with Yask 
-20 minutes
-Meeting with end-user Emma (seller of used clothing)
-2 hours
-Refining requirements
-3 hours
-Design of data model version 1
-3 hours
-Design of Fat Markers version 1
-1 hour
-Get-one-done rails app (g-one-done)
-User authentication (normal user and administrator)
-Listing (add, delete, show, edit, create)
-Listing testing
-
-8 hours
-React example app
-3 hours
-Meeting 2  Ameya
-30 minutes
-Meeting 2 Yask
-20 minutes
-Meeting 3 Yask
-20 minutes
-Meeting 3 Ameya
-20 minutes
-Main application (bunhug):
-
-
-Design of breadboard version 2
-10 minutes
-Design of data model, class diagram mockup versions 2
-30 minutes
-Meetings with Yask and Ameya
-20 minutes
-Implementation of devise for User
-30 minutes
-UI for User (React)
-1 hour
-Testing of User
-30 minutes
-Implementation of Listing with updated attributes, JSON partial
-2 hours
-UI of Listing (React) and Error message UI
-1.5 hours
-Testing of Listing 
-1 hour
-Seed database with fake data
-30 minutes
-Dealing with other errors during development, rabbithole reading too far into security of web applications 
-3 hours
-Meeting 5 with Ameya
-10 minutes
-Total hours
-72 hours and 40 minutes
+| Contribution                                                                                                                                      | Time Spent              |
+|---------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|
+| Gathering Requirements                                                                                                                            | 2.5 hours               |
+| Finding clients                                                                                                                                   | 1.5 hours               |
+| Writing proposal                                                                                                                                  | 3 hours                 |
+| Problems with setup, using Heroku and development environment                                                                                     | 10 hours                |
+| Set up environment, Docker and remote linux environment                                                                                           | 10 hours                |
+| Learning Ruby                                                                                                                                     | 4 hours                 |
+| Learning Ruby on Rails                                                                                                                            | 5 hours                 |
+| Learning vim then switching to vs code                                                                                                            | 2 hours                 |
+| Design of breadboard version 1                                                                                                                    | 2 hours                 |
+| Meeting 1 with Ameya                                                                                                                              | 30 minutes              |
+| Meeting 1 with Yask                                                                                                                               | 20 minutes              |
+| Meeting with end-user Emma (seller of used clothing)                                                                                              | 2 hours                 |
+| Refining requirements                                                                                                                             | 3 hours                 |
+| Design of data model version 1                                                                                                                    | 3 hours                 |
+| Design of Fat Markers version 1                                                                                                                   | 1 hour                  |
+| Get-one-done rails app (g-one-done) User authentication (normal user and administrator) Listing (add, delete, show, edit, create) Listing testing | 8 hours                 |
+| React example app                                                                                                                                 | 3 hours                 |
+| Meeting 2  Ameya                                                                                                                                  | 30 minutes              |
+| Meeting 2 Yask                                                                                                                                    | 20 minutes              |
+| Meeting 3 Yask                                                                                                                                    | 20 minutes              |
+| Meeting 3 Ameya                                                                                                                                   | 20 minutes              |
+| Main application (bunhug):                                                                                                                        |                         |
+| Design of breadboard version 2                                                                                                                    | 10 minutes              |
+| Design of data model, class diagram mockup versions 2                                                                                             | 30 minutes              |
+| Meetings with Yask and Ameya                                                                                                                      | 20 minutes              |
+| Implementation of devise for User                                                                                                                 | 30 minutes              |
+| UI for User (React)                                                                                                                               | 1 hour                  |
+| Testing of User                                                                                                                                   | 30 minutes              |
+| Implementation of Listing with updated attributes, JSON partial                                                                                   | 2 hours                 |
+| UI of Listing (React) and Error message UI                                                                                                        | 1.5 hours               |
+| Testing of Listing                                                                                                                                | 1 hour                  |
+| Seed database with fake data                                                                                                                      | 30 minutes              |
+| Dealing with other errors during development, rabbithole reading too far into security of web applications                                        | 3 hours                 |
+| Meeting 5 with Ameya                                                                                                                              | 10 minutes              |
+| Total hours                                                                                                                                       | 72 hours and 40 minutes |
 
 
 ## Interactions with customers, users and others
