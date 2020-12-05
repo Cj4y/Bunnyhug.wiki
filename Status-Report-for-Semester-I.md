@@ -5,7 +5,7 @@
 
 * Completed the react example app, and g-one-done app to familiarize with Ruby on Rails and React
 * Listing (add, delete, show, edit) functionality
-* Testing of listing controller and model
+* Testing of Listing controller and model
 
 Controller
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/listing_controller_test.PNG)
@@ -41,6 +41,10 @@ Breadboard version 2, fat marker sketches, class diagram version 2
 * Listing - changed data stored
 * Implemented Devise for user authentication which is more comprehensive, tested, and open-source 
 * Changed Listing display for seller and User UI to use React 
+* Added filter for active and inactive Listings
+Add Listing
+![](https://github.com/Cj4y/Bunnyhug/blob/master/add_listing.PNG)
+List of Listings
 ![listing display for seller](https://github.com/Cj4y/Bunnyhug/blob/master/listings_list.PNG)
 Login screen
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/loginscreen_react.PNG)
@@ -80,7 +84,7 @@ No
 Cart
 M
 Partial
-Filter inactive listings
+Filter inactive Listings
 M
 Yes
 
