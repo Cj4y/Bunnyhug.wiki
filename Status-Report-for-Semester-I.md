@@ -55,9 +55,9 @@ M
 Yes
 
 ### Installations: 
-* Ruby language.
-* Rails framework.
-* JavaScript package manager Yarn.
+>* Ruby language.
+>* Rails framework.
+>* JavaScript package manager Yarn.
 * ChromeDriver for automated testing
 * VS code as an editor
 * MySQL database
@@ -170,7 +170,7 @@ Total hours
 
 
 ## Interactions with customers, users and others
-### Main contributions
+### Main contributions:
 > For more details see [Meetings notes](https://docs.google.com/document/d/1yYOa656nIEVd7R6eUlaK-jUBmGIYTrjat84k2LgZ0Yk/edit)
 
 ### Ameya (4 meetings):
