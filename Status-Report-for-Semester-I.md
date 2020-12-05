@@ -6,20 +6,22 @@
 * Completed the react example app, and g-one-done app to familiarize with Ruby on Rails and React
 * Listing (add, delete, show, edit) functionality
 * Testing of listing controller and model
+
 Controller
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/listing_controller_test.PNG)
+
 Model
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/listing_model_test.PNG)
 * Seed database with fake data for Listing and User
 * Validation of Listing:  price is >$ 0.01, image is .jpg, .png, .gif only
-![]().
 * Display of Listing and add, delete, edit button UI in plain SCSS
-![]()
+![](https://github.com/Cj4y/Bunnyhug/blob/master/listing_goned.PNG)
 * Display of User login, logout
 ![login_v1](https://github.com/Cj4y/Bunnyhug/blob/master/login.PNG)
-* Validation of User, testing custom authorization with helper
-![]().
-* [Model Relationships mockup] https://github.com/Cj4y/Bunnyhug/blob/master/model_relationships_v2.txt)
+* Validation of User, testing custom authorization, helper and session
+![](https://github.com/Cj4y/Bunnyhug/blob/master/custom_auth_testhelper.PNG)
+![](https://github.com/Cj4y/Bunnyhug/blob/master/custom_auth_session.PNG)
+* [Model Relationships mockup] (https://github.com/Cj4y/Bunnyhug/blob/master/model_relationships_v2.txt)
 * Migration of other classes that are not yet implemented and need to be changed
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/successful_migration.PNG)
 
@@ -37,12 +39,16 @@ Breadboard version 2
 * Implemented Devise for user authentication which is more comprehensive, tested, and open-source 
 * Changed Listing display for seller and User UI to use React 
 ![listing display for seller](https://github.com/Cj4y/Bunnyhug/blob/master/listings_list.PNG)
+Login screen
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/loginscreen_react.PNG)
+Sign up screen
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/signup.PNG)
 * Seed database with fake Listing and User data
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/bunhug_seed.PNG).
 * Add error messages logic (unauthorized  401) and UI
 ![]()
+![](https://github.com/Cj4y/Bunnyhug/blob/master/password_valid.PNG)
+![](https://github.com/Cj4y/Bunnyhug/blob/master/validation_bunhug.PNG)
 
 ## In short
 Task
