@@ -82,7 +82,7 @@ A better workflow is needed, and was developed by the beginning of December afte
 ### Storage of data
 * Prioritize back-end logic over user interface
 ### Computer vision requirement
-* Warning it could be challenging
+* Warning from Wassim that it could be challenging
 * Redefined the requirement to include only colour detection and background removal
 ### Internal system of blacklisting users
 * A field for blacklisting users was added to a listing
