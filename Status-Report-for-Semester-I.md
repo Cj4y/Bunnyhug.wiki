@@ -194,7 +194,7 @@ A better workflow is needed, and was developed by the beginning of December afte
 * Applying computer vision is not simple (this is his research topic)
 * This led to defining the task of adding computer vision as image processing, to autofill simple categories when a user uploads a photo of a listing such as colour and item type
  
-### Emma Hamilton (end-user, costume designer) (1 meeting):
+### Emma Hamilton (end-user, vintage clothing seller, costume designer) (1 meeting):
 * Suggested a trending tags page where sellers can find trends on based on website traffic to market their items more effectively: Ie: #cottagecore
 * Resulted in an addition of a requirement of S, “should do” priority
 
