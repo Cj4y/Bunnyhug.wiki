@@ -216,91 +216,42 @@ Total hours
 * [Proposal](https://github.com/Cj4y/Bunnyhug/wiki/Proposal)
  
 ## Status Tracking
+> > To check the status of requirements see [Requirements](https://docs.google.com/document/d/17YE6KGsO0bgrSybgAEzgey409YD4jtOrBdn7RDiNp7Q/edit)
+
 Not everything was achieved for the first semester, due to the challenges faced resulting in a loss of development time. The main losses were
  
 ## Plans for the next semester 
 > Below are the proposed cycle pitches
- 
-Date
-Task
-Priority
-December
-Verify testing of Listing is complete
-M
+* Meetings with clients are held approximately once a week
 
-
-Implement query of Listings with GraphQL
-M
-
-
-Merge cart from get-one-done rails app to master app
-M
-
-
-Merge administration account authorization logic from get-one-done rails app to master app
-M
-
-
-Add UI for Listing display (homepage)
-M
-
-
-Add ability to add listings to favourites
-M
-January
-Add instant messaging functionality
-S
-
-
-Add submission of offers (price for an item) and acceptance/ rejection of offers
-M
-
-
-Add fake data
-M
-
-
-Add search
-S
-
-
-Testing of added functions in January
-M
-February
-Add UI for displaying listings after filters or search are applied
-M
-
-
-Add auto filling of listing fields with image processing (colour, background extraction) after image upload
-S
-
-
-Add user profile page UI 
-M
-
-
-Allow user to edit their information
-M
-
-
-Add ability to deal with payments
-M
-March
-Testing of February functionality
-M
-
-
-Add ability to track trending hashtags
-S
-
-
-
-
-
-
-
-
-
+| Date     | Task                                                                                                        | Priority |
+|----------|-------------------------------------------------------------------------------------------------------------|----------|
+| December | Verify testing of Listing is complete                                                                       | M        |
+|          | Implement query of Listings with GraphQL                                                                    | M        |
+|          | Merge cart from get-one-done rails app to master app                                                        | M        |
+|          | Merge administration account authorization logic from get-one-done rails app to master app                  | M        |
+|          | Add UI for Listing display (homepage)                                                                       | M        |
+|          | Add ability to add listings to favourites                                                                   | M        |
+| January  | Allow user to view their favourite listings                                                                 | M        |
+|          | Add instant messaging functionality                                                                         | S        |
+|          | Add submission of offers (price for an item) by seller and acceptance/ rejection of offers from buyers      | M        |
+|          | Add fake data                                                                                               | M        |
+|          | Add search                                                                                                  | S        |
+|          | Testing of added functions in January                                                                       | M        |
+| February | Add UI for displaying listings after filters or search are applied                                          | M        |
+|          | Add auto filling of listing fields with image processing (colour, background extraction) after image upload | S        |
+|          | Add user profile page UI                                                                                    | M        |
+|          | Allow user to edit their information                                                                        | M        |
+|          | Add ability to deal with payments                                                                           | M        |
+|          | Add more fields to User (messaging, payments, address)                                                      | M        |
+| March    | Testing of February functionality                                                                           | M        |
+|          | Add ability to track trending hashtags                                                                      | S        |
+|          | Allow users to view the *Collection page of a certain user                                                  | M        |
+|          | Allow user to buy multiple items from a seller at once                                                      | M        |
+|          | Hide listing when buyer confirms their order                                                                | M        |
+| April    | Add notification functionality                                                                              | M        |
+|          | Add notification UI                                                                                         | M        |
+|          | Usability testing                                                                                           | M        |
 
 
 
