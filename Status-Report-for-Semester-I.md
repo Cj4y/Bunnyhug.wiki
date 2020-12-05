@@ -63,7 +63,7 @@ Yes
 * MySQL database
 
 ## Summary of issues considered and resolved
-See [Issues](https://github.com/Cj4y/Bunnyhug/projects)
+> See [Issues](https://github.com/Cj4y/Bunnyhug/projects)
 Issue
 Solution
 Windows system for Linux (WSL) has too many issues for Ruby on Rails development
@@ -79,15 +79,16 @@ A better workflow is needed, and was developed by the beginning of December afte
 
  
 ## Key requirements and technical challenges that have required discussion
-Storage of data
+### Storage of data
 * Prioritize back-end logic over user interface
-Computer vision requirement
+### Computer vision requirement
 * Warning it could be challenging
 * Redefined the requirement to include only colour detection and background removal
-Internal system of blacklisting users
+### Internal system of blacklisting users
 * A field for blacklisting users was added to a listing
-Are users able to deactivate their Listings
+### Are users able to deactivate their Listings
 * Added a field to Listing for seller to toggle if their Listing is active or not
+
 ## Time spent on the project
 Contribution
 Time Spent
@@ -169,9 +170,8 @@ Total hours
 
 
 ## Interactions with customers, users and others
-
 ### Main contributions
-* for more details see [Meetings notes](https://docs.google.com/document/d/1yYOa656nIEVd7R6eUlaK-jUBmGIYTrjat84k2LgZ0Yk/edit)
+> For more details see [Meetings notes](https://docs.google.com/document/d/1yYOa656nIEVd7R6eUlaK-jUBmGIYTrjat84k2LgZ0Yk/edit)
 
 ### Ameya (4 meetings):
 * Suggested ”rss feed” style page for styles - put in can have requirements
