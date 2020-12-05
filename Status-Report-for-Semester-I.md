@@ -4,22 +4,23 @@
 * Completed the react example app, and g-one-done app to familiarize with Ruby on Rails and React
 * Listing (add, delete, show, edit) functionality
 * Testing of listing controller and model
-![]()
+![]().
 * Seed database with fake data for Listing and User
 * Validation of Listing:  price is >$ 0.01, image is .jpg, .png, .gif only
-![]()
+![]().
 * Display of Listing and add, delete, edit button UI in plain SCSS
 ![]()
 * Display of User login, logout
-*Validation of User
+* Validation of User
+![]().
 ## Cycle 2 Summary:
 
 * Cycle 2: pitch, breadboard version 2, fat marker sketches, class diagram version 2
 * Listing - changed data stored
 * Implemented Devise for user authentication which is more
-* Changed Listing and User UI to use react 
+* Changed Listing and User UI to use React 
 * Seed database with fake Listing and User data
-![]()
+![]().
 
 ## In short
 Task
@@ -54,12 +55,13 @@ M
 Yes
 
 ### Installations: 
-•Ruby language.
-•Rails framework.
-•JavaScript package manager Yarn.
-•ChromeDriver for automated testing
-• VS code as an editor
-• MySQL database
+* Ruby language.
+* Rails framework.
+* JavaScript package manager Yarn.
+* ChromeDriver for automated testing
+* VS code as an editor
+* MySQL database
+
 ## Summary of issues considered and resolved
 See [Issues](https://github.com/Cj4y/Bunnyhug/projects)
 Issue
