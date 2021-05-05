@@ -7,3 +7,4 @@ Welcome to the Bunnyhug wiki!
 * [Architecture: Class diagrams and Data Model](https://github.com/Cj4y/Bunnyhug/wiki/Architecture:-Class-diagrams-and-Data-Model)
 * [Requirements](https://github.com/Cj4y/Bunnyhug/wiki/Requirements)
 * [Breadboard](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard)
+* [Final Report](https://github.com/Cj4y/Bunnyhug/wiki/Final-Report-Semester-2)
