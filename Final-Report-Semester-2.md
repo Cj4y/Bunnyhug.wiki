@@ -1,6 +1,9 @@
 Challenges
 Problems with dependencies:
-https://dev.to/cseeman/what-s-up-with-mimemagic-breaking-everything-he1
+[Website displayed nothing error origin](https://dev.to/cseeman/what-s-up-with-mimemagic-breaking-everything-he1)
+This particular issue inspired the re-write of the web application, due to the incompatibilities of updating the Rails version, and the time sink of rolling back database changes in Rails.
+
+Note: The original application with Ruby language with a PostgreSQL database using Rails and ReactJS was rewritten due to the numerous difficulties and complexity of writing an API between Rails and ReactJS, viewable on the [featureItem](https://github.com/Cj4y/Bunnyhug/tree/featureItem)and [testing](https://github.com/Cj4y/Bunnyhug/tree/testing)branches.
 
 
 # Summary of the work completed
@@ -15,57 +18,26 @@ https://dev.to/cseeman/what-s-up-with-mimemagic-breaking-everything-he1
 ### Breadboard final version
 ![breadboard](https://github.com/Cj4y/Bunnyhug/blob/master/breadboard2.PNG)
 
-### Class diagram final version
-![Class diagram final version](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
+### Class diagram ideal version
+![Class diagram ideal version](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
+
+### Class diagram for current code
+![Class diagram current code]()
+
+### Previous high-level architecture
+[Link]()
+
+### UI diagrams
+[UI diagrams]()
 
 ### Installations: 
->* Ruby language.
->* Rails framework.
->* JavaScript package manager Yarn.
-> * ChromeDriver for automated testing
-> * VS code as an editor
-> * PostgreSQL database
+> * ReactJS
+> * Firebase database
+> * Front end code: SCSS and Material-ui tables
+> * Payments: Stripe
 
 ## Summary of issues considered and resolved
-> See [Issues](https://github.com/Cj4y/Bunnyhug/projects)| Issue | Solution |
-| Issue                                                                            | Solution                                                                                                                                                                             |
-|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Windows system for Linux (WSL) has too many issues for Ruby on Rails development | Use a remote server (Hetzner) with a non-default port remotely over ssh in Visual Studio Code Secured port connections with firewall                                                 |
-| Which database solution to use?                                                  | Whichever works at this point in development Secured MySQL database after trying PostgreSQL                                                                                          |
-| Implemented custom authentication                                                | Switched over to Devise since it is too complicated to deal with custom authentication                                                                                               |
-| Spent too much time on Ruby, Rails and React tutorials                           | A better workflow is needed, and was developed by the beginning of December after becoming familiar with language, development and testing tools Follow the issue tracking on GitHub |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-|                                                                                  |                                                                                                                                                                                      |
-
+> See [Issues](https://github.com/Cj4y/Bunnyhug/projects)
 
 ## Key requirements and technical challenges that have required discussion
 > ### Storage of data
@@ -77,7 +49,6 @@ https://dev.to/cseeman/what-s-up-with-mimemagic-breaking-everything-he1
 > * A field for blacklisting users was added to a listing
 > ### Are users able to deactivate their Listings
 > * Added a field to Listing for seller to toggle if their Listing is active or not
-
 
 
 ## Time spent on the project
