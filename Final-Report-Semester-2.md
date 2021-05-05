@@ -1,16 +1,31 @@
-Challenges
-Problems with dependencies:
-[Website displayed nothing error origin](https://dev.to/cseeman/what-s-up-with-mimemagic-breaking-everything-he1)
-This particular issue inspired the re-write of the web application, due to the incompatibilities of updating the Rails version, and the time sink of rolling back database changes in Rails.
+### The main functions of "Bunnyhug"
+* Market platform for second-hand clothing
+* Transactions between “buyer” and “seller” users
+* Able to buy items in a cart
 
-Note: The original application with Ruby language with a PostgreSQL database using Rails and ReactJS was rewritten due to the numerous difficulties and complexity of writing an API between Rails and ReactJS, viewable on the [featureItem](https://github.com/Cj4y/Bunnyhug/tree/featureItem)and [testing](https://github.com/Cj4y/Bunnyhug/tree/testing)branches.
+### Challenges
+* Problems with dependencies:
+
+[Website displayed nothing error origin](https://dev.to/cseeman/what-s-up-with-mimemagic-breaking-everything-he1)
+
+This particular issue inspired the re-write of the web application, due to the incompatibilities of updating the Rails version (6.1), and the time sink of rolling back database changes in Rails.
+
+* API incompatibility
+Ruby on Rails as API with ReactJS Front-End
+Other solutions exist, (react on rails, rails react.. ) but were found to cause deployment issues, have limited support
+
+
+#### Note: 
+The original application with Ruby language with a PostgreSQL database using Rails and ReactJS was rewritten due to the numerous difficulties and complexity of writing an API between Rails and ReactJS, viewable on the [featureItem](https://github.com/Cj4y/Bunnyhug/tree/featureItem)and [testing](https://github.com/Cj4y/Bunnyhug/tree/testing)branches.
 
 
 # Summary of the work completed
 
-## Cycle 1 Summary:
+## Cycle 3 Summary:
 
-## Cycle 2 Summary:
+## Cycle 4 Summary:
+
+## Cycle 5 Summary:
 
 ### Fat marker sketches
 ![Fat markers](https://github.com/Cj4y/Bunnyhug/blob/master/fatmarkers_v1.PNG)
@@ -90,3 +105,13 @@ Not everything was achieved during the course of the project, due to the challen
 ## Result of the customer walkthrough
 
 ## Future plans
+#### Addition of requirements:
+* Notifications, messaging
+* Offers (price for an item) by seller and acceptance/ rejection of offers from buyers
+* Shipping options, shows flat-rate shipping
+* Data validation
+* User profile editing
+* Favourites page + filtering
+* Suggestions
+* Editing of products
+* Implementation of image processing  (gathering colour and product category type) after a user uploads an image. 
