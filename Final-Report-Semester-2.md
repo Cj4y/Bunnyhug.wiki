@@ -30,6 +30,7 @@ The previous website code is viewable on the (stable) [featureItem](https://gith
 
 ## Cycle 3 Summary:
 
+
 ## Cycle 4 Summary:
 
 ## Cycle 5 Summary:
@@ -71,7 +72,7 @@ The previous website code is viewable on the (stable) [featureItem](https://gith
 > * Ameya suggested the next top priority should be image upload
 > * This was researched and will be accomplished with Cloudinary cloud image storage, with the URI stored in the Firebase database
 > ### Are users able to deactivate their Listings
-> * In the previous website version, a field to Listing for seller to toggle if their Listing is active or not
+> * In the previous website version `testing`, a field to Listing for seller to toggle if their Listing is active or not
 
 
 ## Time spent on the project
@@ -154,3 +155,4 @@ After discussion with the client, the incomplete M priority requirements were ch
 * Suggested items
 * Editing of products
 * Implementation of image processing  (gathering colour and product category type) after a user uploads an image. 
+     -this was tested using the method outlined [here](https://medium.com/data-science-insider/clothing-dataset-5b72cd7c3f1f), but not integrated
