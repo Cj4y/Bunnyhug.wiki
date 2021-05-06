@@ -134,15 +134,6 @@ then with JWT token authentication and looking at session-based which was unfami
 
 ## Meeting notes
 [Meetings notes](https://docs.google.com/document/d/1yYOa656nIEVd7R6eUlaK-jUBmGIYTrjat84k2LgZ0Yk/edit)
-
-
-## Links to documents - Wiki 
-* [Architecture: Class diagrams and Data Model](https://github.com/Cj4y/Bunnyhug/wiki/Architecture:-Class-diagrams-and-Data-Model)
-* [Meeting notes](https://github.com/Cj4y/Bunnyhug/wiki/Meeting-notes)
-* [Requirements](https://github.com/Cj4y/Bunnyhug/wiki/Requirements)
-* [Breadboard](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard)
-* [Cycles](https://github.com/Cj4y/Bunnyhug/wiki/Cycles)
-* [Proposal](https://github.com/Cj4y/Bunnyhug/wiki/Proposal)
  
 Not everything was achieved during the course of the project, due to the challenges faced and loss of development time. However, tests were completed that were helpful to validate the work completed. The state of completion is as follows.
 
