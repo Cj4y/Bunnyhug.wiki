@@ -28,7 +28,7 @@ However, there was not enough time to integrate existing code with the new rewri
 
 The current website code is viewable on branch [rewrite](https://github.com/Cj4y/Bunnyhug/tree/rewrite)
 
-The previous website code is viewable on the (stable) [featureItem](https://github.com/Cj4y/Bunnyhug/tree/featureItem)and [testing](https://github.com/Cj4y/Bunnyhug/tree/testing)branches.
+The previous website code is viewable on the (stable) [featureItem](https://github.com/Cj4y/Bunnyhug/tree/featureItem) and [testing](https://github.com/Cj4y/Bunnyhug/tree/testing) branches.
 
 
 # Summary of the work completed
