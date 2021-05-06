@@ -56,6 +56,7 @@ The previous website code is viewable on the (stable) [featureItem](https://gith
 * view the *Collection page of a certain user pushed to lower priority
 * tracked known bugs
 * upload of images by user would take to long to build, would need to switch to Firebase's realtime data base and test code
+*not integrated add product alternative form [code](https://codesandbox.io/s/material-demo-forked-tkpre?file=/demo.js:0-21603)
 
 ### Architecture of old application
 [Old architecture](https://github.com/Cj4y/Bunnyhug/blob/master/archprevious.PNG)
