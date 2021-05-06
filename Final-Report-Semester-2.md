@@ -17,7 +17,13 @@ Other solutions exist, (react on rails, rails react.. ) but were found to cause 
 
 
 #### Important to note:*** 
-The original application with Ruby language with a PostgreSQL database using Rails and ReactJS was rewritten due to the numerous difficulties and complexity of writing an API between Rails and ReactJS, viewable on the [featureItem](https://github.com/Cj4y/Bunnyhug/tree/featureItem)and [testing](https://github.com/Cj4y/Bunnyhug/tree/testing)branches.
+The original application with Ruby language with a PostgreSQL database using Rails and ReactJS was rewritten due to the numerous difficulties and complexity of writing an API between Rails and ReactJS.
+
+However, there was not enough time to integrate existing code with the new rewritten website. 
+
+The current website code is viewable on branch [rewrite](https://github.com/Cj4y/Bunnyhug/tree/rewrite)
+
+The previous website code is viewable on the (stable) [featureItem](https://github.com/Cj4y/Bunnyhug/tree/featureItem)and [testing](https://github.com/Cj4y/Bunnyhug/tree/testing)branches.
 
 
 # Summary of the work completed
@@ -48,26 +54,24 @@ The original application with Ruby language with a PostgreSQL database using Rai
 
 ### Installations: 
 > * ReactJS
-> * Firebase database
+> * Firebase database (configuration in `/firebase`)
 > * Front end code: SCSS and Material-ui tables
-> * Payments: Stripe
+> * Payments: Stripe `/stripe`
 > * CI/ CD: GitHub Actions, Heroku 
 > * Hosting Heroku / Firebase
-> *Testing: Jest, Enzyme
+> * Testing: Jest, Enzyme (see `spec.js` files per react component in `src/components`)
 
-## Summary of issues considered and resolved
-> See [Issues](https://github.com/Cj4y/Bunnyhug/projects)
+## **Issues ** based on requirements - status tracking
+> See [Issues](https://github.com/Cj4y/Bunnyhug/issues?q=is%3Aissue+is%3Aclosed)
 
 ## Key requirements and technical challenges that have required discussion
 > ### Storage of data
 > * Prioritize back-end logic over user interface
-> ### Computer vision requirement
-> * Warning from Wassim that it could be challenging
-> * Redefined the requirement to include only colour detection and background removal
-> ### Internal system of blacklisting users
-> * A field for blacklisting users was added to a listing
+> ### Usability of photo uploads by link
+> * Ameya suggested the next top priority should be image upload
+> * This was researched and will be accomplished with Cloudinary cloud image storage, with the URI stored in the Firebase database
 > ### Are users able to deactivate their Listings
-> * Added a field to Listing for seller to toggle if their Listing is active or not
+> * In the previous website version, a field to Listing for seller to toggle if their Listing is active or not
 
 
 ## Time spent on the project
@@ -86,27 +90,55 @@ The original application with Ruby language with a PostgreSQL database using Rai
 * [Cycles](https://github.com/Cj4y/Bunnyhug/wiki/Cycles)
 * [Proposal](https://github.com/Cj4y/Bunnyhug/wiki/Proposal)
  
-
-## Status Tracking
-> To check the status of requirements see [Requirements](https://docs.google.com/document/d/17YE6KGsO0bgrSybgAEzgey409YD4jtOrBdn7RDiNp7Q/edit)
-> See also [Issues](https://github.com/Cj4y/Bunnyhug/issues)
 Not everything was achieved during the course of the project, due to the challenges faced and loss of development time. However, tests were completed that were helpful to validate the work completed. The state of completion is as follows.
 
  ### Summary of work semester 2
+See [Issues](https://github.com/Cj4y/Bunnyhug/issues?q=is%3Aissue+is%3Aclosed) for all tasks completed.
+After discussion with the client, the incomplete M priority requirements were changed to S due to the deadline.
 
 | Task                                             | Priority | Complete        |
 |--------------------------------------------------|----------|-----------------|
-| User accounts (create, edit, delete, admin type) | M        | Yes, with test  |
-| User authentication                              | M        | Yes, with test  |
-| Authorization                                    | M        | Partial, errors |
-| Listing (create, edit, delete, show), for Seller | M        | Yes, no UI      |
-| Listing display for Buyer                        | M        | No              |
-| Filtering Listings                               | M        | No              |
-| Order of buyer (create, edit, delete, show)      | M        | No              |
-| Cart                                             | M        | Partial         |
-| Filter inactive listings                         | M        | Yes             |
+| User accounts (create, delete, admin type) | M        | Yes             |
+| User authentication                              | M        | Yes  |
+| Authorization  (hiding checkout, etc from non-registered users)| M        | Yes|
+| Add and delete items to cart | M        | Yes   |
+| Cart page                                             | M        | Partial         |
+| Checkout page      | M        | Yes              |
+| Checkout address component      | M        | Yes              |
+| Checkout shipping options      | M        | No             |
+| Payment information (credit card) with Stripe      | M        | Yes              |
+| Page with orders of buyer (show)      | M        | Yes              |
+| Listing (create, delete, show), for Seller | M        | Yes  *bug    |
+| Listing display for non registered users | M        | Yes              |
+| Filtering Listings                               | M        | Yes              |
+| Add listing to favourites                         | M        | Not yet integrated  |
+| Filter inactive listings                         | M        | Not yet integrated  |
+| Add fake data | M | Partial, 5000 images exist on the cloudinary storeage, but not integrated |
+| offers (price for an item) acceptance/ rejection | M        | No              |
+| Search | M        | No              |
+|Add UI for displaying listings after filters applied | M | No|
+|Add ability to track trending hashtags|||
+|Allow users to view the *Collection page of a certain user|||
+|Allow user to buy multiple items from a seller at once	|M|Yes|
+|Hide listing when buyer confirms their order	|M|No|
+|Add notification functionality	|M|No|
+|Usability testing|M|Yes|
+|Add auto filling of listing fields with image processing (colour, background extraction) after image upload|S|No|
+|Component testing|M|Yes|
+|Integration testing|M|Partial|
+
+
+#### Bugs:
+* Issue #! User registration with email and password does not always work unlike Google account sign-in
+* Issue #! Filter of listings by category does not update UI display
+* Issue #! Users are able to delete other listings
+   -add userID field to listing 
+* Issue #! 
+
 
 ## Result of the customer walkthrough
+* next top priority should be image upload, this is a usability issue
+* 
 
 ## Future plans
 #### Addition of requirements:
