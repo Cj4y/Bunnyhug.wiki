@@ -1,5 +1,6 @@
 ### View the website
-[Bunnyhug](https://bunnyhug-f68c7.web.app/)
+
+[Bunnyhug](https://github.com/Cj4y/Bunnyhug/wiki/How-to-view-the-application)
 
 ***See code on the [rewrite](https://github.com/Cj4y/Bunnyhug/tree/rewrite) branch
 
