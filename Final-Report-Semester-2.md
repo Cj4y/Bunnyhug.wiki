@@ -1,3 +1,6 @@
+### View the website
+[Bunnyhug](https://bunnyhug-f68c7.web.app/)
+
 ### The main functions of "Bunnyhug"
 * Market platform for second-hand clothing
 * Transactions between “buyer” and “seller” users
