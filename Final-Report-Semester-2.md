@@ -111,14 +111,14 @@ After discussion with the client, the incomplete M priority requirements were ch
 | Listing (create, delete, show), for Seller | M        | Yes  *bug    |
 | Listing display for non registered users | M        | Yes              |
 | Filtering Listings                               | M        | Yes              |
-| Add listing to favourites                         | M        | Not yet integrated  |
-| Filter inactive listings                         | M        | Not yet integrated  |
-| Add fake data | M | Partial, 5000 images exist on the cloudinary storeage, but not integrated |
+| Add listing to favourites                         | M        | Not yet integrated from `featureItem` |
+| Filter inactive listings                         | M        | Not yet integrated from `featureItem` |
+| Add fake data | M | Partial, 4393 images exist on the Cloudinary storeage, but not integrated [Screenshot] () |
 | offers (price for an item) acceptance/ rejection | M        | No              |
 | Search | M        | No              |
 |Add UI for displaying listings after filters applied | M | No|
-|Add ability to track trending hashtags|||
-|Allow users to view the *Collection page of a certain user|||
+|Add ability to track trending hashtags|M|No|
+|Allow users to view the *Collection page of a certain user|M|No|
 |Allow user to buy multiple items from a seller at once	|M|Yes|
 |Hide listing when buyer confirms their order	|M|No|
 |Add notification functionality	|M|No|
@@ -128,26 +128,29 @@ After discussion with the client, the incomplete M priority requirements were ch
 |Integration testing|M|Partial|
 
 
-#### Bugs:
+#### Important bugs:
 * Issue #! User registration with email and password does not always work unlike Google account sign-in
 * Issue #! Filter of listings by category does not update UI display
 * Issue #! Users are able to delete other listings
    -add userID field to listing 
 * Issue #! 
+* Issue #!
 
-
-## Result of the customer walkthrough
+## Result of the customer usability testing walkthrough
 * next top priority should be image upload, this is a usability issue
-* 
+* will there be an option to pick a size 
+    -no, it is built for people selling their second hand items, so it is rare someone would have two of the same item, so it is safe to let them just create a new listing
+* images are different sizes on the explore page, it does not look good by design
+   -this will be fixed by Material-ui grid's 
 
 ## Future plans
 #### Addition of requirements:
 * Notifications, messaging
 * Offers (price for an item) by seller and acceptance/ rejection of offers from buyers
 * Shipping options, shows flat-rate shipping
-* Data validation
+* More UI showing data validation
 * User profile editing
-* Favourites page + filtering
-* Suggestions
+* Favourites page + filtering of these favourited listings
+* Suggested items
 * Editing of products
 * Implementation of image processing  (gathering colour and product category type) after a user uploads an image. 
