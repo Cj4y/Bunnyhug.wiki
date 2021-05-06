@@ -1,6 +1,8 @@
 ### View the website
 [Bunnyhug](https://bunnyhug-f68c7.web.app/)
 
+***See code on the `rewrite` branch
+
 ### The main functions of "Bunnyhug"
 * Market platform for second-hand clothing
 * Transactions between “buyer” and “seller” users
@@ -40,6 +42,7 @@ The previous website code is viewable on the (stable) [featureItem](https://gith
 ## Cycle 4 Summary:
 * UI design work
 * Cart
+*CI/ CD set up Heroku, Github Actions
 * Instant messaging functionality pushed to lower priority
 * Offers pushed to lower priority
 * Listing filters pushed
@@ -51,24 +54,44 @@ The previous website code is viewable on the (stable) [featureItem](https://gith
 * Add ability to track trending hashtags pushed to lower priority
 * view the *Collection page of a certain user pushed to lower priority
 * tracked known bugs
+* upload of images by user would take to long to build, would need to switch to Firebase's realtime data base and test code
+
+### Architecture of old application
+[Old architecture](https://github.com/Cj4y/Bunnyhug/blob/master/archprevious.PNG)
+
+### [Architecture of current application](https://github.com/Cj4y/Bunnyhug/blob/master/newarch.PNG)
+![](https://github.com/Cj4y/Bunnyhug/blob/master/newarch.PNG)
+
+### To manage UI state, react, redux, hooks and external libraries are used: axios, reselect and more
+
+They follow this architecture
+![](https://github.com/Cj4y/Bunnyhug/blob/master/reactmoredetails.PNG)
+
+### Database Security Rules (Firestore)
+![](https://github.com/Cj4y/Bunnyhug/blob/master/FirebaseRules.PNG)
 
 ### Fat marker sketches
-![Fat markers](https://github.com/Cj4y/Bunnyhug/blob/master/fatmarkers_v1.PNG)
+![Fat markers](https://github.com/Cj4y/Bunnyhug/blob/master/fatmarkers.PNG)
 
-### Breadboard final version
-![breadboard](https://github.com/Cj4y/Bunnyhug/blob/master/breadboard2.PNG)
+### Breadboard final version (ideal)
+![breadboard](https://github.com/Cj4y/Bunnyhug/blob/master/breadboard%20V3.PNG)
 
-### Class diagram ideal version
-![Class diagram ideal version](https://github.com/Cj4y/Bunnyhug/blob/master/class_diag_v2.PNG)
+### Data model
+![model](https://github.com/Cj4y/Bunnyhug/blob/master/model.PNG)
 
 ### Class diagram for current code
 ![Class diagram current code]()
 
-### Previous high-level architecture
-[Link]()
+### Examples of data validation [One](https://github.com/Cj4y/Bunnyhug/blob/master/validation.PNG)  [Two (scroll right)](https://github.com/Cj4y/Bunnyhug/blob/master/registervalidation2.png)
 
-### UI diagrams
-[UI diagrams]()
+
+### [Sample images from project Cloudinary](https://github.com/Cj4y/Bunnyhug/blob/master/cloudinary.PNG)
+
+### [Database index shown with products collection](https://github.com/Cj4y/Bunnyhug/blob/master/productsDB.PNG)
+
+### [Github Actions (CD)](https://github.com/Cj4y/Bunnyhug/actions)
+
+### [Heroku CI (scroll right)](https://github.com/Cj4y/Bunnyhug/blob/master/CI.PNG)
 
 ### Installations: 
 > * ReactJS
@@ -100,18 +123,16 @@ then with JWT token authentication and looking at session-based which was unfami
 ## Time spent on the project
 | Contribution                 | Time Spent  |
 |------------------------------|-------------|
-|||  
-|||  
-|||  
-|||  
-|||  
-|||  
-|||  
-|||  
-|||  
-|||  
+|Cycle 3| 15 hours|  
+|Meetings|1 hour|  
+|Cycle 4|30 hours|  
+|Meetings|30 minutes|  
+|Cycle 5| 45 hours|  
+|Meetings|30 minutes|  
+|Final report|1.5 hours|  
+|Presentations and diagrams|1.5 hours|
+|Total time| 95 hours| 
     
-
 
 ## Meeting notes
 [Meetings notes](https://docs.google.com/document/d/1yYOa656nIEVd7R6eUlaK-jUBmGIYTrjat84k2LgZ0Yk/edit)
