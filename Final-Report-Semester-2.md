@@ -167,7 +167,7 @@ After discussion with the client, the incomplete M priority requirements were ch
 | Filtering Listings                               | M        | Yes              |
 | Add listing to favourites                         | M        | Not yet integrated from `featureItem` |
 | Filter inactive listings                         | M        | Not yet integrated from `featureItem` |
-| Add fake data | M | Partial, 4393 images exist on the Cloudinary storeage, but not integrated [Screenshot] () |
+| Add fake data | M | Partial, 4393 images exist on the Cloudinary storeage, but not integrated [Screenshot] (https://github.com/Cj4y/Bunnyhug/blob/master/cloudinary.PNG) |
 | offers (price for an item) acceptance/ rejection | M        | No              |
 | Search | M        | No              |
 |Add UI for displaying listings after filters applied | M | No|
