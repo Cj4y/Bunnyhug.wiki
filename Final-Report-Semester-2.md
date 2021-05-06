@@ -1,7 +1,7 @@
 ### View the website
 [Bunnyhug](https://bunnyhug-f68c7.web.app/)
 
-***See code on the `rewrite` branch
+***See code on the [rewrite](https://github.com/Cj4y/Bunnyhug/tree/rewrite) branch
 
 ### The main functions of "Bunnyhug"
 * Market platform for second-hand clothing
@@ -104,6 +104,7 @@ They follow this architecture
 
 ## **Issues ** based on requirements - status tracking
 > See [Issues](https://github.com/Cj4y/Bunnyhug/issues?q=is%3Aissue+is%3Aclosed)
+> [Original requirements](https://docs.google.com/document/d/17YE6KGsO0bgrSybgAEzgey409YD4jtOrBdn7RDiNp7Q/edit)
 
 ## Key requirements and technical challenges that have required discussion
 > ### Storage of data
