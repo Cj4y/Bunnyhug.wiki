@@ -32,11 +32,25 @@ The previous website code is viewable on the (stable) [featureItem](https://gith
 # Summary of the work completed
 
 ## Cycle 3 Summary:
-
-
+* Listing display accepted
+* Set up of database and Cloudinary
+* Listing querying pushed to lower priority
+* Add listing to favourites pushed to lower priority
+ 
 ## Cycle 4 Summary:
+* UI design work
+* Cart
+* Instant messaging functionality pushed to lower priority
+* Offers pushed to lower priority
+* Listing filters pushed
 
 ## Cycle 5 Summary:
+* rewrite of entire application
+* tests
+* order and my closet (add a product) pages added for logged in users
+* Add ability to track trending hashtags pushed to lower priority
+* view the *Collection page of a certain user pushed to lower priority
+* tracked known bugs
 
 ### Fat marker sketches
 ![Fat markers](https://github.com/Cj4y/Bunnyhug/blob/master/fatmarkers_v1.PNG)
@@ -70,16 +84,33 @@ The previous website code is viewable on the (stable) [featureItem](https://gith
 
 ## Key requirements and technical challenges that have required discussion
 > ### Storage of data
-> * Prioritize back-end logic over user interface
+> * Prioritize back-end logic over user interface was the logic in the first semester
+> * However, this proved challenging because of the API to talk between the Rails backend and React front end of the application
+> * User authentication was done in two different ways through the evolution of the app, through Devise which did not play well with React,
+then with JWT token authentication and looking at session-based which was unfamiliar technically, this later worked better with pure javascript in the new application technology stack.
 > ### Usability of photo uploads by link
-> * Ameya suggested the next top priority should be image upload
+> * Ameya reconfirmed that the next top priority should be image upload
+> * There was not enough time to perform this, but it was enough to add a link to hosted images on product upload for the MVP 
 > * This was researched and will be accomplished with Cloudinary cloud image storage, with the URI stored in the Firebase database
+> * [Cloudinary plan](https://docs.google.com/presentation/d/1-pDW4JNS7f_RMiHirBXCQraXC_md8DjIbVVA8RO3Ejc/edit?usp=sharing)
 > ### Are users able to deactivate their Listings
 > * In the previous website version `testing`, a field to Listing for seller to toggle if their Listing is active or not
 
 
 ## Time spent on the project
-| Contribution                                                                                                                                      | Time Spent              
+| Contribution                 | Time Spent  |
+|------------------------------|-------------|
+|||  
+|||  
+|||  
+|||  
+|||  
+|||  
+|||  
+|||  
+|||  
+|||  
+    
 
 
 ## Meeting notes
@@ -133,12 +164,12 @@ After discussion with the client, the incomplete M priority requirements were ch
 
 
 #### Important bugs:
-* Issue #! User registration with email and password does not always work unlike Google account sign-in
-* Issue #! Filter of listings by category does not update UI display
-* Issue #! Users are able to delete other listings
+* Issue #97 User registration with email and password does not always work unlike Google account sign-in
+* Issue #98 Filter of listings by category does not update UI display
+* Issue #100 Users are able to delete other listings
    -add userID field to listing 
-* Issue #! 
-* Issue #!
+* Issue #94 Products not deleted after bought
+* Issue #99 Checkout page does not clear to order confirmation page
 
 ## Result of the customer usability testing walkthrough
 * next top priority should be image upload, this is a usability issue
