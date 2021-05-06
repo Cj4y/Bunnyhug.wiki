@@ -10,12 +10,13 @@
 
 This particular issue inspired the re-write of the web application, due to the incompatibilities of updating the Rails version (6.1), and the time sink of rolling back database changes in Rails.
 
-* API incompatibility
+* API incompatibility:
+
 Ruby on Rails as API with ReactJS Front-End
 Other solutions exist, (react on rails, rails react.. ) but were found to cause deployment issues, have limited support
 
 
-#### Note: 
+#### Important to note:*** 
 The original application with Ruby language with a PostgreSQL database using Rails and ReactJS was rewritten due to the numerous difficulties and complexity of writing an API between Rails and ReactJS, viewable on the [featureItem](https://github.com/Cj4y/Bunnyhug/tree/featureItem)and [testing](https://github.com/Cj4y/Bunnyhug/tree/testing)branches.
 
 
@@ -50,6 +51,9 @@ The original application with Ruby language with a PostgreSQL database using Rai
 > * Firebase database
 > * Front end code: SCSS and Material-ui tables
 > * Payments: Stripe
+> * CI/ CD: GitHub Actions, Heroku 
+> * Hosting Heroku / Firebase
+> *Testing: Jest, Enzyme
 
 ## Summary of issues considered and resolved
 > See [Issues](https://github.com/Cj4y/Bunnyhug/projects)
