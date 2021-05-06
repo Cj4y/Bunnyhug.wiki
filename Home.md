@@ -6,4 +6,4 @@ Welcome to the Bunnyhug wiki!
 * [Requirements, original](https://github.com/Cj4y/Bunnyhug/wiki/Requirements)
 * Requirements status/ issue tracking: See GitHub project Issues tab
 * [Breadboard](https://github.com/Cj4y/Bunnyhug/wiki/Breadboard)
-* [Final Report](https://github.com/Cj4y/Bunnyhug/wiki/Final-Report-Semester-2)
+* ***[Final Report](https://github.com/Cj4y/Bunnyhug/wiki/Final-Report-Semester-2)
