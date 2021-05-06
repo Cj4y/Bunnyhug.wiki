@@ -100,8 +100,8 @@ They follow this architecture
 > * Testing: Jest, Enzyme (see `spec.js` files per react component in `src/components`)
 
 ## **Issues ** based on requirements - status tracking
-> See [Issues](https://github.com/Cj4y/Bunnyhug/issues?q=is%3Aissue+is%3Aclosed)
-> [Original requirements](https://docs.google.com/document/d/17YE6KGsO0bgrSybgAEzgey409YD4jtOrBdn7RDiNp7Q/edit)
+> * See [Issues](https://github.com/Cj4y/Bunnyhug/issues?q=is%3Aissue+is%3Aclosed)
+> * [Original requirements](https://docs.google.com/document/d/17YE6KGsO0bgrSybgAEzgey409YD4jtOrBdn7RDiNp7Q/edit)
 
 ## Key requirements and technical challenges that have required discussion
 > ### Storage of data
