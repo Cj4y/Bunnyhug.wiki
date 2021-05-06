@@ -79,9 +79,6 @@ They follow this architecture
 ### Data model
 ![model](https://github.com/Cj4y/Bunnyhug/blob/master/model.PNG)
 
-### Class diagram for current code
-![Class diagram current code]()
-
 ### Examples of data validation [One](https://github.com/Cj4y/Bunnyhug/blob/master/validation.PNG)  [Two (scroll right)](https://github.com/Cj4y/Bunnyhug/blob/master/registervalidation2.png)
 
 
