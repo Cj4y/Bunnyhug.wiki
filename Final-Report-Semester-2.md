@@ -64,7 +64,7 @@ The previous website code is viewable on the (stable) [featureItem](https://gith
 ### [Architecture of current application](https://github.com/Cj4y/Bunnyhug/blob/master/newarch.PNG)
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/newarch.PNG)
 
-### To manage UI state, react, redux, hooks and external libraries are used: axios, reselect and more
+### To manage UI state, react, redux, hooks and external libraries are used: axios, react and more
 
 They follow this architecture
 ![](https://github.com/Cj4y/Bunnyhug/blob/master/reactmoredetails.PNG)
